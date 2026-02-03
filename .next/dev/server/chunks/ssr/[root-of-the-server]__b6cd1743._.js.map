@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 10, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/ebyza/Desktop/kira-takip-uygulamasi/src/components/theme-provider.tsx"],"sourcesContent":["'use client';\n\nimport { ThemeProvider as NextThemesProvider } from 'next-themes';\n\ninterface ThemeProviderProps {\n  children: React.ReactNode;\n  attribute?: string;\n  defaultTheme?: string;\n  enableSystem?: boolean;\n  disableTransitionOnChange?: boolean;\n}\n\nexport function ThemeProvider({ children, ...props }: ThemeProviderProps) {\n  return <NextThemesProvider {...props}>{children}</NextThemesProvider>;\n}\n"],"names":[],"mappings":";;;;;AAEA;AAFA;;;AAYO,SAAS,cAAc,EAAE,QAAQ,EAAE,GAAG,OAA2B;IACtE,qBAAO,8OAAC,iKAAkB;QAAE,GAAG,KAAK;kBAAG;;;;;;AACzC"}}]
+}

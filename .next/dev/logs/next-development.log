@@ -1,0 +1,1887 @@
+[00:00:00.776] Server  LOG     ✓ Ready in 503ms
+[00:00:17.043] Server  ERROR   ⨯ ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+
+[00:00:17.768] Server  WARN    ⚠ Cross origin request detected from 127.0.0.1 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+[00:00:17.993] Browser ERROR   uncaughtError: Error: ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+
+[00:00:18.154] Browser ERROR   ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+[00:00:18.528] Browser ERROR   ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+[00:00:20.440] Browser ERROR   ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+[00:00:24.656] Browser ERROR   ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+[00:00:34.124] Browser ERROR   ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+[00:00:45.459] Browser ERROR   ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+[00:01:01.560] Server  ERROR   ⨯ ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+
+[00:01:01.715] Browser ERROR   uncaughtError: Error: ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+
+[00:01:01.889] Browser ERROR   ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+[00:01:01.889] Browser ERROR   ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+[00:01:02.462] Browser ERROR   ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+[00:01:02.462] Browser ERROR   ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+[00:01:02.580] Server  ERROR   ⨯ ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+
+[00:01:02.810] Browser ERROR   uncaughtError: Error: ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+
+[00:01:02.952] Browser ERROR   ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+[00:01:02.952] Browser ERROR   ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+[00:01:03.482] Browser ERROR   ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+[00:01:03.482] Browser ERROR   ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+[00:01:03.482] Browser ERROR   ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+[00:13:56.452] Browser ERROR   ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+[00:13:56.452] Browser ERROR   ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+[00:13:56.469] Browser ERROR   ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+[00:13:56.469] Browser ERROR   ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+[00:17:09.308] Server  LOG     ✓ Compiled in 110ms
+[00:17:09.580] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:17:09.580] Server  WARN    ⚠ Fast Refresh had to perform a full reload when ./node_modules/next/dist/shared/lib/router/router.js changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:17:09.580] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:17:09.592] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:17:09.592] Server  WARN    ⚠ Fast Refresh had to perform a full reload when ./node_modules/next/dist/shared/lib/router/router.js changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:17:09.592] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:17:09.676] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:17:09.676] Server  WARN    ⚠ Fast Refresh had to perform a full reload when ./node_modules/next/dist/shared/lib/router/router.js changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:17:09.676] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:17:09.687] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:17:09.688] Server  WARN    ⚠ Fast Refresh had to perform a full reload when ./node_modules/next/dist/shared/lib/router/router.js changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:17:09.698] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:17:10.253] Browser ERROR   uncaughtError: Error: ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+
+[00:17:10.281] Browser ERROR   uncaughtError: Error: ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+
+[00:17:11.471] Browser ERROR   ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+[00:17:11.471] Browser ERROR   ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+[00:17:11.471] Browser ERROR   ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+[00:17:11.471] Browser ERROR   ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+[00:17:11.471] Browser ERROR   ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+[00:17:11.471] Browser ERROR   ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+[00:19:07.286] Server  LOG     ✓ Compiled in 163ms
+[00:19:07.458] Server  ERROR   ⨯ ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+
+[00:19:07.463] Server  ERROR   ⨯ ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+
+[00:19:07.470] Server  ERROR   ⨯ ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+
+[00:19:07.521] Server  ERROR   ⨯ ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+
+[00:19:07.525] Server  ERROR   ⨯ ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+
+[00:19:07.541] Server  ERROR   ⨯ ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+
+[00:19:07.951] Browser ERROR   uncaughtError: Error: ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+
+[00:19:08.176] Browser ERROR   uncaughtError: Error: ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+
+[00:19:08.472] Browser ERROR   ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+[00:19:08.472] Browser ERROR   ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+[00:19:08.472] Browser ERROR   ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+[00:19:08.472] Browser ERROR   ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+[00:19:08.472] Browser ERROR   ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+[00:19:08.472] Browser ERROR   ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+[00:19:08.472] Browser ERROR   ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+[00:19:33.467] Browser ERROR   ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+[00:19:33.468] Browser ERROR   ./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\ebyza\Desktop\kira-takip-uygulamasi\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (C:\Users\ebyza\Desktop\kira-takip-uygulamasi\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:103:5)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+[00:19:35.112] Server  LOG     ✓ Compiled in 362ms
+[00:19:36.628] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:19:36.729] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:20:03.511] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:20:59.122] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:27:35.967] Server  LOG     ✓ Compiled in 28ms
+[00:27:46.181] Server  LOG     ✓ Compiled in 109ms
+[00:27:51.348] Server  LOG     ✓ Compiled in 27ms
+[00:28:24.765] Server  LOG     ✓ Compiled in 103ms
+[00:28:49.577] Server  LOG     ✓ Compiled in 57ms
+[00:29:05.299] Server  LOG     ✓ Compiled in 67ms
+[00:30:20.748] Server  LOG     ✓ Compiled in 83ms
+[00:30:25.696] Server  LOG     ✓ Compiled in 33ms
+[00:30:40.845] Server  LOG     ✓ Compiled in 61ms
+[00:31:05.310] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:31:06.439] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:31:11.250] Browser ERROR   Received NaN for the `%s` attribute. If this is expected, cast the value to a string. value
+[00:31:56.934] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:32:27.827] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:35:09.414] Server  LOG     ✓ Compiled in 151ms
+[00:35:17.028] Server  LOG     ✓ Compiled in 20ms
+[00:35:38.962] Server  LOG     ✓ Compiled in 97ms
+[00:35:58.648] Server  LOG     ✓ Compiled in 64ms
+[00:36:46.069] Server  LOG     ✓ Compiled in 61ms
+[00:40:34.112] Server  LOG     ✓ Compiled in 34ms
+[00:40:56.732] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:40:57.648] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:41:03.626] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:41:04.506] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:41:18.518] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:42:15.435] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:42:56.515] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:44:55.731] Server  LOG     ✓ Compiled in 74ms
+[00:48:59.962] Server  LOG     ✓ Compiled in 33ms
+[00:49:12.314] Server  LOG     ✓ Compiled in 32ms
+[00:49:20.508] Server  LOG     ✓ Compiled in 30ms
+[00:49:35.078] Server  LOG     ✓ Compiled in 41ms
+[00:49:35.461] Browser ERROR   A component is changing a controlled input to be uncontrolled. This is likely caused by the value changing from a defined to undefined, which should not happen. Decide between using a controlled or uncontrolled input element for the lifetime of the component. More info: https://react.dev/link/controlled-components
+[00:49:35.461] Browser ERROR   A component is changing a controlled input to be uncontrolled. This is likely caused by the value changing from a defined to undefined, which should not happen. Decide between using a controlled or uncontrolled input element for the lifetime of the component. More info: https://react.dev/link/controlled-components
+[00:49:35.461] Browser ERROR   A component is changing a controlled input to be uncontrolled. This is likely caused by the value changing from a defined to undefined, which should not happen. Decide between using a controlled or uncontrolled input element for the lifetime of the component. More info: https://react.dev/link/controlled-components
+[00:50:07.675] Server  LOG     ✓ Compiled in 55ms
+[00:51:04.522] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:51:04.674] Browser ERROR   A component is changing a controlled input to be uncontrolled. This is likely caused by the value changing from a defined to undefined, which should not happen. Decide between using a controlled or uncontrolled input element for the lifetime of the component. More info: https://react.dev/link/controlled-components
+[00:51:05.604] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:51:05.744] Browser ERROR   A component is changing a controlled input to be uncontrolled. This is likely caused by the value changing from a defined to undefined, which should not happen. Decide between using a controlled or uncontrolled input element for the lifetime of the component. More info: https://react.dev/link/controlled-components
+[00:52:20.214] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:52:20.361] Browser ERROR   A component is changing a controlled input to be uncontrolled. This is likely caused by the value changing from a defined to undefined, which should not happen. Decide between using a controlled or uncontrolled input element for the lifetime of the component. More info: https://react.dev/link/controlled-components
+[00:52:21.135] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:52:21.274] Browser ERROR   A component is changing a controlled input to be uncontrolled. This is likely caused by the value changing from a defined to undefined, which should not happen. Decide between using a controlled or uncontrolled input element for the lifetime of the component. More info: https://react.dev/link/controlled-components
+[00:55:29.544] Server  LOG     ✓ Compiled in 27ms
+[00:55:46.316] Server  LOG     ✓ Compiled in 72ms
+[00:56:34.724] Server  LOG     ✓ Compiled in 117ms
+[00:56:48.445] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:56:49.932] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:56:52.993] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:57:06.598] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:58:28.172] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:00:19.166] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:10:04.731] Server  LOG     ✓ Compiled in 58ms
+[01:10:42.530] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:10:43.278] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:16:04.299] Server  WARN    ⚠ ./tailwind.config.js:17:9
+Parsing ecmascript source code failed
+  15 |      "border-dark": "#2a3140",
+  16 |       }
+> 17 |         background: "hsl(var(--background))",
+     |         ^^^^^^^^^^
+  18 |         foreground: "hsl(var(--foreground))",
+  19 |         card: {
+  20 |           DEFAULT: "hsl(var(--card))",
+
+Expected ',', got 'ident'
+
+
+[01:16:04.314] Server  WARN    ⚠ ./tailwind.config.js:17:9
+Parsing ecmascript source code failed
+  15 |      "border-dark": "#2a3140",
+  16 |       }
+> 17 |         background: "hsl(var(--background))",
+     |         ^^^^^^^^^^
+  18 |         foreground: "hsl(var(--foreground))",
+  19 |         card: {
+  20 |           DEFAULT: "hsl(var(--card))",
+
+Expected ',', got 'ident'
+
+
+[01:16:04.330] Server  WARN    ⚠ ./tailwind.config.js:17:9
+Parsing ecmascript source code failed
+  15 |      "border-dark": "#2a3140",
+  16 |       }
+> 17 |         background: "hsl(var(--background))",
+     |         ^^^^^^^^^^
+  18 |         foreground: "hsl(var(--foreground))",
+  19 |         card: {
+  20 |           DEFAULT: "hsl(var(--card))",
+
+Expected ',', got 'ident'
+
+
+[01:16:04.342] Server  WARN    ⚠ ./tailwind.config.js:17:9
+Parsing ecmascript source code failed
+  15 |      "border-dark": "#2a3140",
+  16 |       }
+> 17 |         background: "hsl(var(--background))",
+     |         ^^^^^^^^^^
+  18 |         foreground: "hsl(var(--foreground))",
+  19 |         card: {
+  20 |           DEFAULT: "hsl(var(--card))",
+
+Expected ',', got 'ident'
+
+
+[01:16:04.352] Server  WARN    ⚠ ./tailwind.config.js:17:9
+Parsing ecmascript source code failed
+  15 |      "border-dark": "#2a3140",
+  16 |       }
+> 17 |         background: "hsl(var(--background))",
+     |         ^^^^^^^^^^
+  18 |         foreground: "hsl(var(--foreground))",
+  19 |         card: {
+  20 |           DEFAULT: "hsl(var(--card))",
+
+Expected ',', got 'ident'
+
+
+[01:16:04.369] Server  WARN    ⚠ ./tailwind.config.js:17:9
+Parsing ecmascript source code failed
+  15 |      "border-dark": "#2a3140",
+  16 |       }
+> 17 |         background: "hsl(var(--background))",
+     |         ^^^^^^^^^^
+  18 |         foreground: "hsl(var(--foreground))",
+  19 |         card: {
+  20 |           DEFAULT: "hsl(var(--card))",
+
+Expected ',', got 'ident'
+
+
+[01:16:04.382] Server  WARN    ⚠ ./tailwind.config.js:17:9
+Parsing ecmascript source code failed
+  15 |      "border-dark": "#2a3140",
+  16 |       }
+> 17 |         background: "hsl(var(--background))",
+     |         ^^^^^^^^^^
+  18 |         foreground: "hsl(var(--foreground))",
+  19 |         card: {
+  20 |           DEFAULT: "hsl(var(--card))",
+
+Expected ',', got 'ident'
+
+
+[01:16:04.414] Server  WARN    ⚠ ./tailwind.config.js:17:9
+Parsing ecmascript source code failed
+  15 |      "border-dark": "#2a3140",
+  16 |       }
+> 17 |         background: "hsl(var(--background))",
+     |         ^^^^^^^^^^
+  18 |         foreground: "hsl(var(--foreground))",
+  19 |         card: {
+  20 |           DEFAULT: "hsl(var(--card))",
+
+Expected ',', got 'ident'
+
+
+[01:16:04.429] Server  WARN    ⚠ ./tailwind.config.js:17:9
+Parsing ecmascript source code failed
+  15 |      "border-dark": "#2a3140",
+  16 |       }
+> 17 |         background: "hsl(var(--background))",
+     |         ^^^^^^^^^^
+  18 |         foreground: "hsl(var(--foreground))",
+  19 |         card: {
+  20 |           DEFAULT: "hsl(var(--card))",
+
+Expected ',', got 'ident'
+
+
+[01:16:04.440] Server  WARN    ⚠ ./tailwind.config.js:17:9
+Parsing ecmascript source code failed
+  15 |      "border-dark": "#2a3140",
+  16 |       }
+> 17 |         background: "hsl(var(--background))",
+     |         ^^^^^^^^^^
+  18 |         foreground: "hsl(var(--foreground))",
+  19 |         card: {
+  20 |           DEFAULT: "hsl(var(--card))",
+
+Expected ',', got 'ident'
+
+
+[01:16:04.453] Server  WARN    ⚠ ./tailwind.config.js:17:9
+Parsing ecmascript source code failed
+  15 |      "border-dark": "#2a3140",
+  16 |       }
+> 17 |         background: "hsl(var(--background))",
+     |         ^^^^^^^^^^
+  18 |         foreground: "hsl(var(--foreground))",
+  19 |         card: {
+  20 |           DEFAULT: "hsl(var(--card))",
+
+Expected ',', got 'ident'
+
+
+[01:16:04.472] Server  WARN    ⚠ ./tailwind.config.js:17:9
+Parsing ecmascript source code failed
+  15 |      "border-dark": "#2a3140",
+  16 |       }
+> 17 |         background: "hsl(var(--background))",
+     |         ^^^^^^^^^^
+  18 |         foreground: "hsl(var(--foreground))",
+  19 |         card: {
+  20 |           DEFAULT: "hsl(var(--card))",
+
+Expected ',', got 'ident'
+
+
+[01:16:04.487] Server  WARN    ⚠ ./tailwind.config.js:17:9
+Parsing ecmascript source code failed
+  15 |      "border-dark": "#2a3140",
+  16 |       }
+> 17 |         background: "hsl(var(--background))",
+     |         ^^^^^^^^^^
+  18 |         foreground: "hsl(var(--foreground))",
+  19 |         card: {
+  20 |           DEFAULT: "hsl(var(--card))",
+
+Expected ',', got 'ident'
+
+
+[01:16:04.509] Server  WARN    ⚠ ./tailwind.config.js:17:9
+Parsing ecmascript source code failed
+  15 |      "border-dark": "#2a3140",
+  16 |       }
+> 17 |         background: "hsl(var(--background))",
+     |         ^^^^^^^^^^
+  18 |         foreground: "hsl(var(--foreground))",
+  19 |         card: {
+  20 |           DEFAULT: "hsl(var(--card))",
+
+Expected ',', got 'ident'
+
+
+[01:16:04.523] Server  WARN    ⚠ ./tailwind.config.js:17:9
+Parsing ecmascript source code failed
+  15 |      "border-dark": "#2a3140",
+  16 |       }
+> 17 |         background: "hsl(var(--background))",
+     |         ^^^^^^^^^^
+  18 |         foreground: "hsl(var(--foreground))",
+  19 |         card: {
+  20 |           DEFAULT: "hsl(var(--card))",
+
+Expected ',', got 'ident'
+
+
+[01:17:12.832] Server  LOG     ✓ Compiled in 341ms
+[01:17:12.867] Server  WARN    ⚠ ./tailwind.config.js:65:10
+Parsing ecmascript source code failed
+  63 |     },
+  64 |   },
+> 65 |   plugins: [],
+     |          ^
+  66 | }
+  67 |
+
+Expected ';', '}' or <eof>
+
+
+[01:17:12.883] Server  WARN    ⚠ ./tailwind.config.js:65:10
+Parsing ecmascript source code failed
+  63 |     },
+  64 |   },
+> 65 |   plugins: [],
+     |          ^
+  66 | }
+  67 |
+
+Expected ';', '}' or <eof>
+
+
+[01:17:12.897] Server  WARN    ⚠ ./tailwind.config.js:65:10
+Parsing ecmascript source code failed
+  63 |     },
+  64 |   },
+> 65 |   plugins: [],
+     |          ^
+  66 | }
+  67 |
+
+Expected ';', '}' or <eof>
+
+
+[01:17:12.920] Server  WARN    ⚠ ./tailwind.config.js:65:10
+Parsing ecmascript source code failed
+  63 |     },
+  64 |   },
+> 65 |   plugins: [],
+     |          ^
+  66 | }
+  67 |
+
+Expected ';', '}' or <eof>
+
+
+[01:17:12.940] Server  WARN    ⚠ ./tailwind.config.js:65:10
+Parsing ecmascript source code failed
+  63 |     },
+  64 |   },
+> 65 |   plugins: [],
+     |          ^
+  66 | }
+  67 |
+
+Expected ';', '}' or <eof>
+
+
+[01:17:12.953] Server  WARN    ⚠ ./tailwind.config.js:65:10
+Parsing ecmascript source code failed
+  63 |     },
+  64 |   },
+> 65 |   plugins: [],
+     |          ^
+  66 | }
+  67 |
+
+Expected ';', '}' or <eof>
+
+
+[01:17:12.965] Server  WARN    ⚠ ./tailwind.config.js:65:10
+Parsing ecmascript source code failed
+  63 |     },
+  64 |   },
+> 65 |   plugins: [],
+     |          ^
+  66 | }
+  67 |
+
+Expected ';', '}' or <eof>
+
+
+[01:17:12.977] Server  WARN    ⚠ ./tailwind.config.js:65:10
+Parsing ecmascript source code failed
+  63 |     },
+  64 |   },
+> 65 |   plugins: [],
+     |          ^
+  66 | }
+  67 |
+
+Expected ';', '}' or <eof>
+
+
+[01:17:12.990] Server  WARN    ⚠ ./tailwind.config.js:65:10
+Parsing ecmascript source code failed
+  63 |     },
+  64 |   },
+> 65 |   plugins: [],
+     |          ^
+  66 | }
+  67 |
+
+Expected ';', '}' or <eof>
+
+
+[01:17:13.004] Server  WARN    ⚠ ./tailwind.config.js:65:10
+Parsing ecmascript source code failed
+  63 |     },
+  64 |   },
+> 65 |   plugins: [],
+     |          ^
+  66 | }
+  67 |
+
+Expected ';', '}' or <eof>
+
+
+[01:17:13.015] Server  WARN    ⚠ ./tailwind.config.js:65:10
+Parsing ecmascript source code failed
+  63 |     },
+  64 |   },
+> 65 |   plugins: [],
+     |          ^
+  66 | }
+  67 |
+
+Expected ';', '}' or <eof>
+
+
+[01:17:13.029] Server  WARN    ⚠ ./tailwind.config.js:65:10
+Parsing ecmascript source code failed
+  63 |     },
+  64 |   },
+> 65 |   plugins: [],
+     |          ^
+  66 | }
+  67 |
+
+Expected ';', '}' or <eof>
+
+
+[01:17:13.044] Server  WARN    ⚠ ./tailwind.config.js:65:10
+Parsing ecmascript source code failed
+  63 |     },
+  64 |   },
+> 65 |   plugins: [],
+     |          ^
+  66 | }
+  67 |
+
+Expected ';', '}' or <eof>
+
+
+[01:17:13.060] Server  WARN    ⚠ ./tailwind.config.js:65:10
+Parsing ecmascript source code failed
+  63 |     },
+  64 |   },
+> 65 |   plugins: [],
+     |          ^
+  66 | }
+  67 |
+
+Expected ';', '}' or <eof>
+
+
+[01:17:13.077] Server  WARN    ⚠ ./tailwind.config.js:65:10
+Parsing ecmascript source code failed
+  63 |     },
+  64 |   },
+> 65 |   plugins: [],
+     |          ^
+  66 | }
+  67 |
+
+Expected ';', '}' or <eof>
+
+
+[01:24:29.539] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:24:30.943] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:24:31.986] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:24:32.843] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:24:33.799] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:24:43.482] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:24:43.483] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<SegmentViewNode>} forbidden={undefined} ...>
+      <RedirectBoundary>
+        <RedirectErrorBoundary router={{...}}>
+          <InnerLayoutRouter url="/" tree={[...]} params={{}} cacheNode={{rsc:<Fragment>, ...}} segmentPath={[...]} ...>
+            <SegmentViewNode type="page" pagePath="page.tsx">
+              <SegmentTrieNode>
+              <ClientPageRoot Component={function Dashboard} serverProvidedParams={{...}}>
+                <Dashboard params={Promise} searchParams={Promise}>
+                  <div className="min-h-scre...">
+                    <div className="flex">
+                      <aside>
+                      <main className="flex-1">
+                        <div className="max-w-7xl ...">
+                          <header>
+                          <section className="grid grid-...">
+                            <div className="bg-gradien...">
+                              <div>
+                              <div className="flex items...">
+                                <input
+                                  type="number"
+                                  value={20000}
+                                  onChange={function onChange}
+                                  className="text-blue-900 dark:text-blue-100 text-4xl font-bold bg-transparent border..."
+                                  placeholder="0"
+-                                 fdprocessedid="8oaw1"
+                                >
+                                ...
+                            <div className="bg-gradien...">
+                              <div>
+                              <div className="flex items...">
+                                <input
+                                  type="number"
+                                  value={0}
+                                  onChange={function onChange}
+                                  className="text-red-900 dark:text-red-100 text-4xl font-bold bg-transparent border-0..."
+                                  placeholder="0"
+-                                 fdprocessedid="kmpeaw"
+                                >
+                                ...
+                            ...
+                          <div className="bg-card sh...">
+                            <div className="flex items...">
+                              <div>
+                              <button
+                                onClick={function addNewContract}
+                                className="px-4 py-2 bg-primary text-primary-foreground hover:bg-primary/90 rounded-xl..."
+-                               fdprocessedid="3tlqkp"
+                              >
+                            ...
+                              <tbody>
+                                <tr className="border-b h..." onClick={function onClick}>
+                                  <td className="py-4 px-6">
+                                    <input
+                                      type="text"
+                                      value="Ahmet Yılmaz"
+                                      onChange={function onChange}
+                                      onClick={function onClick}
+                                      className="font-medium text-foreground bg-transparent border-0 hover:border-b ho..."
+-                                     fdprocessedid="z69ccg"
+                                    >
+                                  <td className="py-4 px-6">
+                                    <div className="flex items...">
+                                      <input
+                                        type="text"
+                                        value="Kadıköy Daire"
+                                        onChange={function onChange}
+                                        onClick={function onClick}
+                                        className="text-muted-foreground bg-transparent border-0 hover:border-b hover:..."
+-                                       fdprocessedid="ndx8fi"
+                                      >
+                                      ...
+                                  <td>
+                                  <td>
+                                  <td className="py-4 px-6 ...">
+                                    <input
+                                      type="number"
+                                      value={20000}
+                                      onChange={function onChange}
+                                      onClick={function onClick}
+                                      className="font-medium text-foreground bg-transparent border-0 hover:border-b ho..."
+-                                     fdprocessedid="fp3nl"
+                                    >
+                                  <td className="py-4 px-6">
+                                    <div className="flex items...">
+                                      <input
+                                        type="number"
+                                        value={15}
+                                        onChange={function onChange}
+                                        onClick={function onClick}
+                                        className="w-16 text-muted-foreground bg-transparent border-0 hover:border-b h..."
+-                                       fdprocessedid="01pjh"
+                                      >
+                                      <span>
+                                      <button
+                                        onClick={function onClick}
+                                        className="px-2 py-1 text-xs font-medium bg-primary/10 hover:bg-primary/20 dar..."
+-                                       fdprocessedid="vpaqu"
+                                      >
++                                       %25
+                                      ...
+                                  <td className="py-4 px-6 ...">
+                                    <input
+                                      type="number"
+                                      value={23000}
+                                      onChange={function onChange}
+                                      onClick={function onClick}
+                                      className="font-medium text-foreground bg-transparent border-0 hover:border-b ho..."
+-                                     fdprocessedid="jct0at"
+                                    >
+                                  <td className="py-4 px-6 ...">
+                                    <button
+                                      onClick={function onClick}
+                                      className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-me..."
+-                                     fdprocessedid="gsy9qn"
+                                    >
+                                  <td className="py-4 px-6 ...">
+                                    <button
+                                      onClick={function onClick}
+                                      className="p-2 hover:bg-red-100 dark:hover:bg-red-900/20 rounded-lg transition-c..."
+-                                     fdprocessedid="guzm3f"
+                                    >
+                                <tr className="border-b h..." onClick={function onClick}>
+                                  <td className="py-4 px-6">
+                                    <input
+                                      type="text"
+                                      value="Ayşe Kaya"
+                                      onChange={function onChange}
+                                      onClick={function onClick}
+                                      className="font-medium text-foreground bg-transparent border-0 hover:border-b ho..."
+-                                     fdprocessedid="awd9m7"
+                                    >
+                                  <td className="py-4 px-6">
+                                    <div className="flex items...">
+                                      <input
+                                        type="text"
+                                        value="Beşiktaş Ofis"
+                                        onChange={function onChange}
+                                        onClick={function onClick}
+                                        className="text-muted-foreground bg-transparent border-0 hover:border-b hover:..."
+-                                       fdprocessedid="hgnqva"
+                                      >
+                                      ...
+                                  <td>
+                                  <td>
+                                  <td className="py-4 px-6 ...">
+                                    <input
+                                      type="number"
+                                      value={16000}
+                                      onChange={function onChange}
+                                      onClick={function onClick}
+                                      className="font-medium text-foreground bg-transparent border-0 hover:border-b ho..."
+-                                     fdprocessedid="ckw0oi"
+                                    >
+                                  <td className="py-4 px-6">
+                                    <div className="flex items...">
+                                      <input
+                                        type="number"
+                                        value={10}
+                                        onChange={function onChange}
+                                        onClick={function onClick}
+                                        className="w-16 text-muted-foreground bg-transparent border-0 hover:border-b h..."
+-                                       fdprocessedid="xvmge"
+                                      >
+                                      <span>
+                                      <button
+                                        onClick={function onClick}
+                                        className="px-2 py-1 text-xs font-medium bg-primary/10 hover:bg-primary/20 dar..."
+-                                       fdprocessedid="5ttv65"
+                                      >
++                                       %25
+                                      ...
+                                  <td className="py-4 px-6 ...">
+                                    <input
+                                      type="number"
+                                      value={17600}
+                                      onChange={function onChange}
+                                      onClick={function onClick}
+                                      className="font-medium text-foreground bg-transparent border-0 hover:border-b ho..."
+-                                     fdprocessedid="ev64aa"
+                                    >
+                                  <td className="py-4 px-6 ...">
+                                    <button
+                                      onClick={function onClick}
+                                      className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-me..."
+-                                     fdprocessedid="pklmsb"
+                                    >
+                                  <td className="py-4 px-6 ...">
+                                    <button
+                                      onClick={function onClick}
+                                      className="p-2 hover:bg-red-100 dark:hover:bg-red-900/20 rounded-lg transition-c..."
+-                                     fdprocessedid="l3n5n"
+                                    >
+                                <tr className="border-b h..." onClick={function onClick}>
+                                  <td className="py-4 px-6">
+                                    <input
+                                      type="text"
+                                      value="Mehmet Demir"
+                                      onChange={function onChange}
+                                      onClick={function onClick}
+                                      className="font-medium text-foreground bg-transparent border-0 hover:border-b ho..."
+-                                     fdprocessedid="bzeie8"
+                                    >
+                                  <td className="py-4 px-6">
+                                    <div className="flex items...">
+                                      <input
+                                        type="text"
+                                        value="Üsküdar Dükkan"
+                                        onChange={function onChange}
+                                        onClick={function onClick}
+                                        className="text-muted-foreground bg-transparent border-0 hover:border-b hover:..."
+-                                       fdprocessedid="dvsr4"
+                                      >
+                                      ...
+                                  <td>
+                                  <td>
+                                  <td className="py-4 px-6 ...">
+                                    <input
+                                      type="number"
+                                      value={24000}
+                                      onChange={function onChange}
+                                      onClick={function onClick}
+                                      className="font-medium text-foreground bg-transparent border-0 hover:border-b ho..."
+-                                     fdprocessedid="vtk0ur"
+                                    >
+                                  <td className="py-4 px-6">
+                                    <div className="flex items...">
+                                      <input
+                                        type="number"
+                                        value={25}
+                                        onChange={function onChange}
+                                        onClick={function onClick}
+                                        className="w-16 text-muted-foreground bg-transparent border-0 hover:border-b h..."
+-                                       fdprocessedid="zr3de9"
+                                      >
+                                      <span>
+                                      <button
+                                        onClick={function onClick}
+                                        className="px-2 py-1 text-xs font-medium bg-primary/10 hover:bg-primary/20 dar..."
+-                                       fdprocessedid="954g3"
+                                      >
++                                       %25
+                                      ...
+                                  <td className="py-4 px-6 ...">
+                                    <input
+                                      type="number"
+                                      value={30000}
+                                      onChange={function onChange}
+                                      onClick={function onClick}
+                                      className="font-medium text-foreground bg-transparent border-0 hover:border-b ho..."
+-                                     fdprocessedid="i588u7"
+                                    >
+                                  <td className="py-4 px-6 ...">
+                                    <button
+                                      onClick={function onClick}
+                                      className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-me..."
+-                                     fdprocessedid="dywca"
+                                    >
+                                  <td className="py-4 px-6 ...">
+                                    <button
+                                      onClick={function onClick}
+                                      className="p-2 hover:bg-red-100 dark:hover:bg-red-900/20 rounded-lg transition-c..."
+-                                     fdprocessedid="di4o9"
+                                    >
+                                <tr className="border-b h..." onClick={function onClick}>
+                                  <td className="py-4 px-6">
+                                    <input
+                                      type="text"
+                                      value="Fatma Öztürk"
+                                      onChange={function onChange}
+                                      onClick={function onClick}
+                                      className="font-medium text-foreground bg-transparent border-0 hover:border-b ho..."
+-                                     fdprocessedid="4ckje"
+                                    >
+                                  <td className="py-4 px-6">
+                                    <div className="flex items...">
+                                      <input
+                                        type="text"
+                                        value="Şişli Villa"
+                                        onChange={function onChange}
+                                        onClick={function onClick}
+                                        className="text-muted-foreground bg-transparent border-0 hover:border-b hover:..."
+-                                       fdprocessedid="ffp6t"
+                                      >
+                                      ...
+                                  <td>
+                                  <td>
+                                  <td className="py-4 px-6 ...">
+                                    <input
+                                      type="number"
+                                      value={30000}
+                                      onChange={function onChange}
+                                      onClick={function onClick}
+                                      className="font-medium text-foreground bg-transparent border-0 hover:border-b ho..."
+-                                     fdprocessedid="99s1t"
+                                    >
+                                  <td className="py-4 px-6">
+                                    <div className="flex items...">
+                                      <input
+                                        type="number"
+                                        value={20}
+                                        onChange={function onChange}
+                                        onClick={function onClick}
+                                        className="w-16 text-muted-foreground bg-transparent border-0 hover:border-b h..."
+-                                       fdprocessedid="3pm36"
+                                      >
+                                      <span>
+                                      <button
+                                        onClick={function onClick}
+                                        className="px-2 py-1 text-xs font-medium bg-primary/10 hover:bg-primary/20 dar..."
+-                                       fdprocessedid="0d26de"
+                                      >
++                                       %25
+                                      ...
+                                  <td className="py-4 px-6 ...">
+                                    <input
+                                      type="number"
+                                      value={36000}
+                                      onChange={function onChange}
+                                      onClick={function onClick}
+                                      className="font-medium text-foreground bg-transparent border-0 hover:border-b ho..."
+-                                     fdprocessedid="ee9t0p"
+                                    >
+                                  <td className="py-4 px-6 ...">
+                                    <button
+                                      onClick={function onClick}
+                                      className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-me..."
+-                                     fdprocessedid="1k5us"
+                                    >
+                                  <td className="py-4 px-6 ...">
+                                    <button
+                                      onClick={function onClick}
+                                      className="p-2 hover:bg-red-100 dark:hover:bg-red-900/20 rounded-lg transition-c..."
+-                                     fdprocessedid="lts0wq"
+                                    >
+            ...
+          ...
+
+[01:26:07.482] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:26:09.488] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:26:10.442] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:27:25.444] Server  LOG     ✓ Compiled in 47ms
+[01:27:26.460] Browser ERROR   ./src/app/page.tsx:146:4
+Parsing ecmascript source code failed
+  144 |     }
+  145 |   }, [monthlyRent, expenses, isMounted]);
+> 146 |   }, [monthlyRent, expenses]);
+      |    ^
+  147 |
+  148 |   // Load data from localStorage on mount
+  149 |   useEffect(() => {
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[01:27:26.461] Browser ERROR   ./src/app/page.tsx:146:4
+Parsing ecmascript source code failed
+  144 |     }
+  145 |   }, [monthlyRent, expenses, isMounted]);
+> 146 |   }, [monthlyRent, expenses]);
+      |    ^
+  147 |
+  148 |   // Load data from localStorage on mount
+  149 |   useEffect(() => {
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[01:27:26.461] Browser ERROR   ./src/app/page.tsx:146:4
+Parsing ecmascript source code failed
+  144 |     }
+  145 |   }, [monthlyRent, expenses, isMounted]);
+> 146 |   }, [monthlyRent, expenses]);
+      |    ^
+  147 |
+  148 |   // Load data from localStorage on mount
+  149 |   useEffect(() => {
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[01:27:26.461] Browser ERROR   ./src/app/page.tsx:146:4
+Parsing ecmascript source code failed
+  144 |     }
+  145 |   }, [monthlyRent, expenses, isMounted]);
+> 146 |   }, [monthlyRent, expenses]);
+      |    ^
+  147 |
+  148 |   // Load data from localStorage on mount
+  149 |   useEffect(() => {
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[01:27:30.180] Server  LOG     ✓ Compiled in 59ms
+[01:27:36.273] Server  LOG     ✓ Compiled in 71ms
+[01:27:56.504] Server  LOG     ✓ Compiled in 29ms
+[01:29:01.477] Server  LOG     ✓ Compiled in 106ms
+[01:29:02.456] Browser ERROR   ./src/app/page.tsx:424:23
+Parsing ecmascript source code failed
+  422 |                 </div>
+  423 |               </div>
+> 424 |             </section>
+      |                       ^
+> 425 |
+      | ^
+> 426 |             {/* Payment Table */}
+      | ^^^^^^^^^^^^^
+  427 |             <div className="bg-card shadow-xl p-8 rounded-3xl">
+  428 |               <div className="flex items-center justify-between mb-6">
+  429 |                 <div className="flex items-center gap-3">
+
+Expected '</', got 'jsx text'
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[01:29:02.456] Browser ERROR   ./src/app/page.tsx:424:23
+Parsing ecmascript source code failed
+  422 |                 </div>
+  423 |               </div>
+> 424 |             </section>
+      |                       ^
+> 425 |
+      | ^
+> 426 |             {/* Payment Table */}
+      | ^^^^^^^^^^^^^
+  427 |             <div className="bg-card shadow-xl p-8 rounded-3xl">
+  428 |               <div className="flex items-center justify-between mb-6">
+  429 |                 <div className="flex items-center gap-3">
+
+Expected '</', got 'jsx text'
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[01:29:02.456] Browser ERROR   ./src/app/page.tsx:424:23
+Parsing ecmascript source code failed
+  422 |                 </div>
+  423 |               </div>
+> 424 |             </section>
+      |                       ^
+> 425 |
+      | ^
+> 426 |             {/* Payment Table */}
+      | ^^^^^^^^^^^^^
+  427 |             <div className="bg-card shadow-xl p-8 rounded-3xl">
+  428 |               <div className="flex items-center justify-between mb-6">
+  429 |                 <div className="flex items-center gap-3">
+
+Expected '</', got 'jsx text'
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[01:29:02.457] Browser ERROR   ./src/app/page.tsx:424:23
+Parsing ecmascript source code failed
+  422 |                 </div>
+  423 |               </div>
+> 424 |             </section>
+      |                       ^
+> 425 |
+      | ^
+> 426 |             {/* Payment Table */}
+      | ^^^^^^^^^^^^^
+  427 |             <div className="bg-card shadow-xl p-8 rounded-3xl">
+  428 |               <div className="flex items-center justify-between mb-6">
+  429 |                 <div className="flex items-center gap-3">
+
+Expected '</', got 'jsx text'
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[01:29:32.386] Server  LOG     ✓ Compiled in 49ms
+[01:38:17.978] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:38:18.971] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:38:19.850] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:39:52.761] Server  LOG     ✓ Compiled in 51ms
+[01:40:15.202] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:40:16.106] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:40:16.898] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:41:13.445] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:41:13.653] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:41:13.866] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:41:14.636] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:41:15.026] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:41:15.369] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:41:33.577] Server  LOG     ✓ Compiled in 26ms
+[01:42:25.816] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:42:26.601] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:42:43.317] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:42:43.317] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <RedirectBoundary>
+      <RedirectErrorBoundary router={{...}}>
+        <InnerLayoutRouter url="/" tree={[...]} params={{}} cacheNode={{rsc:<Fragment>, ...}} segmentPath={[...]} ...>
+          <SegmentViewNode type="page" pagePath="page.tsx">
+            <SegmentTrieNode>
+            <ClientPageRoot Component={function Dashboard} serverProvidedParams={{...}}>
+              <Dashboard params={Promise} searchParams={Promise}>
+                <div className="min-h-scre...">
+                  <div className="flex">
+                    <aside>
+                    <main className="flex-1">
+                      <div className="max-w-7xl ...">
+                        <header>
+                        <section className="grid grid-...">
+                          <div>
+                          <div className="bg-gradien...">
+                            <div>
+                            <div className="flex items...">
+                              <input
+                                type="number"
+                                value={0}
+                                onChange={function onChange}
+                                className="text-red-900 dark:text-red-100 text-4xl font-bold bg-transparent border-0 b..."
+                                placeholder="0"
+-                               fdprocessedid="wdikt"
+                              >
+                              ...
+                          ...
+                        ...
+          ...
+        ...
+
+[01:42:51.267] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:43:18.711] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:44:27.840] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:44:28.853] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:44:29.702] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:49:08.289] Server  LOG     ✓ Compiled in 43ms
+[02:03:06.469] Browser ERROR   ./src/app/page.tsx:146:4
+Parsing ecmascript source code failed
+  144 |     }
+  145 |   }, [monthlyRent, expenses, isMounted]);
+> 146 |   }, [monthlyRent, expenses]);
+      |    ^
+  147 |
+  148 |   // Load data from localStorage on mount
+  149 |   useEffect(() => {
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[02:03:07.226] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:03:09.594] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:06:20.519] Browser ERROR   ./src/app/page.tsx:146:4
+Parsing ecmascript source code failed
+  144 |     }
+  145 |   }, [monthlyRent, expenses, isMounted]);
+> 146 |   }, [monthlyRent, expenses]);
+      |    ^
+  147 |
+  148 |   // Load data from localStorage on mount
+  149 |   useEffect(() => {
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
